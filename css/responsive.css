@@ -1,0 +1,95 @@
+/* Responsive styles */
+@media (max-width: 1200px) {
+    .slide-content {
+        max-width: 900px;
+    }
+}
+
+@media (max-width: 992px) {
+    .country-content {
+        grid-template-columns: 1fr;
+    }
+    
+    .country-image {
+        max-width: 400px;
+        margin: 0 auto;
+    }
+    
+    .two-columns {
+        grid-template-columns: 1fr;
+        gap: 1.5rem;
+    }
+}
+
+@media (max-width: 768px) {
+    .slide {
+        padding: 1rem;
+    }
+    
+    .slide-content {
+        padding: 1.5rem;
+    }
+    
+    .cover-content h1 {
+        font-size: 1.5rem;
+    }
+    
+    .cover-content h2 {
+        font-size: 1.2rem;
+    }
+    
+    .cover-content h3 {
+        font-size: 1.1rem;
+    }
+    
+    .cover-content h4 {
+        font-size: 1.3rem;
+    }
+    
+    .slide-title {
+        font-size: 1.5rem;
+    }
+    
+    .quick-nav {
+        top: 10px;
+        right: 10px;
+        max-width: 150px;
+    }
+    
+    .quick-nav-btn {
+        width: 25px;
+        height: 25px;
+        font-size: 0.7rem;
+    }
+}
+
+@media (max-width: 576px) {
+    .slide-nav {
+        bottom: 15px;
+    }
+    
+    .nav-btn {
+        width: 40px;
+        height: 40px;
+        font-size: 1rem;
+    }
+    
+    .slide-indicator {
+        padding: 5px 10px;
+        font-size: 0.9rem;
+    }
+    
+    .slide-number {
+        width: 30px;
+        height: 30px;
+        font-size: 0.9rem;
+    }
+    
+    table {
+        font-size: 0.8rem;
+    }
+    
+    th, td {
+        padding: 8px 10px;
+    }
+}
